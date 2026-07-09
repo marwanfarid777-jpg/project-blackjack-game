@@ -4,7 +4,7 @@ A simple Blackjack game built using HTML, CSS, and JavaScript.
 
 ## 📸 Screenshot
 
-![Blackjack Game](screenshot (201).png)
+![Blackjack Game](Screenshot%20(201).png)
 
 ## 🚀 Live Demo
 
