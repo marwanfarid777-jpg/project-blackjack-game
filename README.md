@@ -8,7 +8,7 @@ A simple Blackjack game built using HTML, CSS, and JavaScript.
 
 ## 🚀 Live Demo
 
-https://blackjackgame07.netlify.app/
+[https://blackjackgame07.netlify.app/](https://blackjack-game-07.netlify.app/)
 
 ## 📂 GitHub Repository
 
